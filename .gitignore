@@ -1,0 +1,7 @@
+# runtime captures / temp
+*.pcap
+*.pcapng
+*.cap
+wifi-mode-last-scan
+wifi-mode-bl.txt
+.DS_Store
